@@ -1,0 +1,66 @@
+body {
+    background-color: #a605f1; /* Céu azul */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#game-container {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    margin: auto;
+    border: 2px solid #000;
+    background-color: #8B4513; /* Cor do castelo */
+}
+
+#player {
+    width: 30px;
+    height: 30px;
+    background-color: #a605f1; /* Cor do jogador */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#dragon {
+    width: 30px;
+    height: 30px;
+    background-color: #FF4500; /* Cor do dragão */
+    position: absolute;
+    bottom: 0;
+    left: 100px;
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #FFFFFF;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    background-color: #FF4500; /* Cor dos botões */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #FF6347; /* Cor dos botões ao passar o mouse */
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

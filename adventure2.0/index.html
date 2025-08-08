@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Adventure Game</title>
+</head>
+<body>
+    <div id="game-container">
+        <div id="player"></div>
+        <div id="dragon"></div>
+        <div id="message"></div>
+        <div id="question-container" class="hidden">
+            <h2 id="question"></h2>
+            <div id="options"></div>
+        </div>
+        <div id="game-over" class="hidden">
+            <h1>Game Over</h1>
+            <button onclick="restartGame()">Reiniciar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
